@@ -1,0 +1,20 @@
+7|M Dhoni|O +ve|SY
+18|Virat Kohli|A|FY
+45|Rohit|B+|TY
+12|KL Rahul|AB+|FY
+33|Hardik Pandya|O -ve|SY
+9|Rishabh Pant|B+|TY
+27|Shreyas Iyer|A+|SY
+22|Shubman Gill|O +ve|FY
+99|Jasprit Bumrah|B -ve|TY
+3|Ravindra Jadeja|AB-|SY
+11|Suryakumar Yadav|A|TY
+21|Ishan Kishan|O +ve|FY
+8|Mohammed Siraj|B+|SY
+5|Deepak Chahar|A-|TY
+10|Ravichandran Ashwin|O +ve|SY
+1|Ajinkya Rahane|AB+|FY
+15|Prithvi Shaw|B|TY
+17|Shikhar Dhawan|A+|SY
+23|Yuzvendra Chahal|O -ve|FY
+4|Ravindra Jadeja|B+|TY
